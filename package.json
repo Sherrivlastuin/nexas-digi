@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "api": "python3 server.py",
+    "test:api": "python3 -m unittest discover -s tests",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
